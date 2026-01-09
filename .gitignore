@@ -1,0 +1,51 @@
+# IDEA/PyCharm 配置文件（核心忽略项）
+.idea/
+.trae/
+*.iml
+*.iws
+*.ipr
+out/
+target/
+
+# Python 相关（避免提交编译文件/缓存）
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Poetry 相关（仅提交pyproject.toml和poetry.lock，忽略缓存）
+.poetry/
+poetry-cache/
+
+# 环境变量（敏感信息，绝对不提交）
+.env
+.env.local
+.env.*.local
+
+# Docker 相关（忽略临时构建文件）
+.dockerignore
+docker-compose.override.yml
+*.dockerfile.bak
+
+# Windows 系统文件
+Thumbs.db
+.DS_Store
+*.tmp

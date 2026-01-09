@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "ze_platform"
+version = "0.1.0"
+description = "CS2 ZE平台FastAPI项目"
+authors = ["YourName <your@email.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.11,<3.12"  # 限定Python 3.11（匹配conda环境）
+# FastAPI核心
+fastapi = "0.104.1"
+uvicorn = {extras = ["standard"], version = "0.24.0.post1"}
+# 数据库
+sqlalchemy = "2.0.23"
+pymysql = "1.1.0"
+sqlmodel = "0.0.14"
+# 认证
+python-jose = {extras = ["cryptography"], version = "3.3.0"}
+passlib = {extras = ["bcrypt"], version = "1.7.4"}
+# 工具
+python-multipart = "0.0.6"
+python-dotenv = "1.0.0"
+httpx = "0.25.2"
+
+[tool.poetry.group.dev.dependencies]
+# 开发依赖（如代码格式化，可选）
+black = "23.11.0"
+pytest = "7.4.3"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
